@@ -1,0 +1,1138 @@
+<!doctype html>
+<html lang="en" class="semi-dark">
+
+<head>
+  <!-- Required meta tags -->
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <!-- loader-->
+  <link href="assets/css/pace.min.css" rel="stylesheet" />
+  <script src="assets/js/pace.min.js"></script>
+
+  <!--plugins-->
+  <link href="assets/plugins/perfect-scrollbar/css/perfect-scrollbar.css" rel="stylesheet" />
+  <link href="assets/plugins/metismenu/css/metisMenu.min.css" rel="stylesheet" />
+
+  <!-- CSS Files -->
+  <link href="assets/css/bootstrap.min.css" rel="stylesheet">
+  <link href="assets/css/bootstrap-extended.css" rel="stylesheet">
+  <link href="assets/css/style.css" rel="stylesheet">
+  <link href="assets/css/icons.css" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500&display=swap" rel="stylesheet">
+
+  <!--Theme Styles-->
+  <link href="assets/css/dark-theme.css" rel="stylesheet" />
+  <link href="assets/css/semi-dark.css" rel="stylesheet" />
+  <link href="assets/css/header-colors.css" rel="stylesheet" />
+  <link href="assets/css/rsg-overrides.css?v=1.1" rel="stylesheet" />
+  <title>RSG Portal</title>
+
+  <style>
+   .element-class .img-style > img {
+    width: 100%;
+    height: auto;
+    max-width: 100%;
+    display: block;
+    object-fit: contain;
+  }
+
+  /* Paste bootstrap.min.css content here */
+  </style>
+
+</head>
+<body>
+  <!--start wrapper-->
+  <div class="wrapper">
+    <!-- start page content wrapper-->
+    <div class="page-content-wrapper">
+      <!-- start page content-->
+      <div class="page-content element-class">
+        <div class="row row-cols-3 row-cols-sm-3 row-cols-md-3 row-cols-xl-3 row-cols-xxl-3  mb-3">
+          <div class="col-12 col-lg-3 col-xl-3 col-xxl-3 d-flex justify-content-center img-style">      
+                  <img src="assets/images/logo/RSG Logo wo tagline.png" height="" alt="" />
+          </div>
+          <div class="col-12 col-lg-6 col-xl-6 col-xxl-6">
+          </div>
+          <div class="col-12 col-lg-3 col-xl-3 col-xxl-3">
+            <div class="radius-10 p-2" id="userCard">
+              <div class="d-flex align-items-center justify-content-center">
+                <div class="user-avatar" id="userAvatar"><i class="bx bx-user-circle"></i></div>
+                <div class="ms-3">
+                  <small class="d-block" id="userGreeting">Welcome</small>
+                  <h5 class="mb-0 is-loading" id="userName">&nbsp;</h5>
+                  <div class="user-meta">
+                    <span id="userWeather"></span>
+                    <span id="userLocation"></span>
+                    <a href="#" id="signInLink" class="d-none">Sign in</a>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!--end row-->
+
+        <div class="row mb-1 ">
+          <div class="col-12 col-lg-3 col-xl-3 d-flex">            
+            <div class="card radius-10 bg-transparent shadow-none w-100">
+              <div class="card-body p-0">
+                <div class="row row-cols-1 row-cols-md-2 row-cols-lg-1 row-cols-xl-1 row-cols-xxl-1">
+                  <div class="col">
+                    <div class="card radius-10">
+                  <div class="d-flex align-items-center justify-content-center mt-3">
+                    <h6 class="mb-0">RSG linkedin  </h6>
+                  </div>
+                  <div class="card-body d-flex flex-column align-items-center justify-content-center">
+                    <div class="widget-icon radius-10 bg-linkedin text-white text-center">
+                      <a href="https://www.linkedin.com/company/riyadh-schools-group/posts/?feedView=all" target="_blank" rel="noopener noreferrer" class="text-white">
+                        <div class="font-30">
+                          <i class="lni lni-linkedin-original"></i>
+                        </div>
+                      </a>
+                    </div>
+                    <p class="mb-0 mt-2 text-center">"Alone we can do so little,<br>Together we can do so much"</p>
+                  </div>
+                </div></div>
+                  <div class="col">
+                    <div class="card radius-10 mb-0 weblinks">
+                  <div class="card-body">
+                    <div class="accordion" id="accordionrsgwebsite">
+                      <div class="accordion-item">
+                        <h6 class="accordion-header" id="headingOne">
+                          <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#rsgwebsite" aria-expanded="true" aria-controls="rsgwebsite">
+                            RSG Websites
+                          </button>
+                        </h6>
+                      </div>
+                    </div>
+                    <div id="rsgwebsite" class="sitelinks accordion-collapse show" aria-labelledby="headingOne" data-bs-parent="#accordionrsgwebsite">
+                      <ul class="metismenu accordion-body" id="menulink">
+                        <li>
+                          <a href="https://rsg.org.sa/" target="_blank">
+                            <div class="parent-icon">
+                              <!-- <ion-icon name="link-sharp"></ion-icon> -->
+                              <img src="assets/images/logo/RSG 2.png" class="radius-4" width="25" height="auto" alt="" />
+                            </div>
+                            <div class="menu-title">Riyadh Schools Group</div>
+                          </a>
+                        </li>
+                        <li>
+                          <a href="https://rsg.edu.sa/" target="_blank">
+                            <div class="parent-icon">
+                              <!-- <ion-icon name="link-sharp"></ion-icon> -->
+                                <img src="assets/images/logo/RS Hittin.png" class="radius-4" width="25" height="auto"  alt="" />
+                            </div>
+                            <div class="menu-title">Riyadh Schools</div>
+                          </a>
+                        </li>
+                        <li>
+                          <a href="https://rsg.edu.sa/RSHittin/" target="_blank">
+                            <div class="parent-icon">
+                              <!-- <ion-icon name="link-sharp"></ion-icon> -->
+                                <img src="assets/images/logo/RS Hittin.png" class="radius-4" width="25" height="auto" alt="" />
+                            </div>
+                            <div class="menu-title">Hittin Schools</div>
+                          </a>
+                        </li>
+                        <li>
+                          <a href="https://rsg.edu.sa/RSMiskCity/" target="_blank">
+                            <div class="parent-icon">
+                              <!-- <ion-icon name="link-sharp"></ion-icon> -->
+                                <img src="assets/images/logo/RS Hittin.png" class="radius-4" width="25" height="auto" alt="" />
+                            </div>
+                            <div class="menu-title">RS Misk City</div>
+                          </a>
+                        </li>
+                        <li>
+                          <a href="https://rsg.edu.sa/RSAlMalqa/" target="_blank">
+                            <div class="parent-icon">
+                              <!-- <ion-icon name="link-sharp"></ion-icon> -->
+                                <img src="assets/images/logo/RS Hittin.png" class="radius-4" width="25" height="auto" alt="" />
+                            </div>
+                            <div class="menu-title">RS Al Malqa</div>
+                          </a>
+                        </li>
+                        <li>
+                          <a href="https://riyadhacademy.edu.sa/" target="_blank">
+                            <div class="parent-icon">
+                              <!-- <ion-icon name="link-sharp"></ion-icon> -->
+                                <img src="assets/images/logo/RAG .png" class="radius-4" width="25" height="auto" alt="" />
+                            </div>
+                            <div class="menu-title">Riyadh Academy Global</div>
+                          </a>
+                        </li>
+                        <li>
+                          <a href="https://rsg.org.sa/eli/" target="_blank">
+                            <div class="parent-icon">
+                              <!-- <ion-icon name="link-sharp"></ion-icon> -->
+                                <img src="assets/images/logo/ELI.png" class="radius-4" width="25" height="auto" alt="" />
+                            </div>
+                            <div class="menu-title">Education Leaders Institute</div>
+                          </a>
+                        </li>
+                        <li>
+                          <a href="https://rsg.org.sa/RSFA/" target="_blank">
+                            <div class="parent-icon">
+                              <!-- <ion-icon name="link-sharp"></ion-icon> -->
+                                <img src="assets/images/logo/RSFA.png" class="radius-4" width="25" height="auto" alt="" />
+                            </div>
+                            <div class="menu-title">Riyadh Schools Football Academy</div>
+                          </a>
+                        </li>
+                      </ul>
+                    </div>
+                  </div>
+                </div>
+              </div>             
+            </div>
+                
+                
+              </div>
+            </div>
+          </div>
+          <div class="col-12 col-lg-6 col-xl-6 d-flex">
+            <div class="card radius-10 bg-transparent shadow-none w-100">
+              <div class="card-body p-1">
+                <div class="card radius-10 p-3">
+                  <div class="d-flex align-items-center justify-content-center mb-3">
+                    <h6 class="mb-0">Share Services </h6>
+                  </div>
+                    <div class="row row-cols-2 row-cols-sm-2 row-cols-md-3 row-cols-xl-4 row-cols-xxl-4">
+                      <div class="col">
+                        <div class="card radius-10 bg-kingdomgreen">
+                          <div class="card-body ">
+                            <div class=" align-items-center text-center">
+                              <div class="ms-auto text-white fs-2 ">
+                                <img src="assets/images/shareservicelogo/oracle-icon.png" class="" width="45" height="auto" alt=""/>
+                              </div>
+                              <div class="">
+                                <p class="mb-1 text-white">ERP Service</p>
+                              </div>
+                              
+                            </div>
+                          </div>
+                        </div>
+                      </div>
+                      <div class="col">
+                        <div class="card radius-10 bg-darkteal">
+                          <div class="card-body">
+                            <div class="align-items-center text-center">                              
+                              <div class="ms-auto text-white fs-2">
+                                <img src="assets/images/shareservicelogo/it.png" class="" width="45" height="auto" alt=""/>
+                              </div>
+                              <div class="">
+                                <p class="mb-1 text-white">Service Desk</p>
+                              </div>
+                            </div>
+                          </div>
+                        </div>
+                      </div>
+                      <div class="col">
+                        <div class="card radius-10 bg-teal">
+                          <div class="card-body">
+                            <div class="align-items-center text-center">                              
+                              <div class="ms-auto text-white fs-2">
+                                <img src="assets/images/shareservicelogo/ideation-white.png" class="" width="45" height="auto" alt=""/>
+                              </div>
+                              <div class="">
+                                <p class="mb-1 text-white">Ideation </p>
+                              </div>
+                            </div>
+                          </div>
+                        </div>
+                      </div>
+                      <div class="col">
+                        <div class="card radius-10 bg-electronicgreen">
+                          <div class="card-body">
+                            <div class="align-items-center text-center">                             
+                              <div class="ms-auto text-white fs-2">
+                                <img src="assets/images/shareservicelogo/risk-icon.png" class="" width="45" height="auto" alt=""/>
+                              </div>
+                              <div class="">
+                                <p class="mb-1 text-white">Risk Page</p>
+                              </div>
+                            </div>
+                          </div>
+                        </div>
+                      </div>
+                      <div class="col">
+                        <div class="card radius-10 bg-electronicgreen">
+                          <div class="card-body">
+                            <div class="align-items-center text-center">                             
+                              <div class="ms-auto text-white fs-2">
+                                <img src="assets/images/shareservicelogo/travel.png" class="" width="45" height="auto" alt=""/>
+                              </div>
+                              <div class="">
+                                <p class="mb-1 text-white">Travel Service</p>
+                              </div>
+                            </div>
+                          </div>
+                        </div>
+                        </div>
+                        <div class="col">
+                          <div class="card radius-10 bg-teal">
+                            <div class="card-body">
+                              <div class="align-items-center text-center">
+                                <div class="ms-auto text-white fs-2">
+                                  <img src="assets/images/shareservicelogo/delivery.png" class="" width="45" height="auto" alt="" />
+                                </div>
+                                <div class="">
+                                  <p class="mb-1 text-white">Delivery Portal</p>
+                                </div>
+                              </div>
+                            </div>
+                          </div>
+                        </div>
+                        <div class="col">
+                          <div class="card radius-10 bg-darkteal">
+                            <div class="card-body">
+                              <div class="align-items-center text-center">                             
+                              <div class="ms-auto text-white fs-2">
+                                <img src="assets/images/shareservicelogo/offer.png" class="" width="45" height="auto" alt=""/>
+                              </div>
+                              <div class="">
+                                <p class="mb-1 text-white">Employees' offer</p>
+                              </div>
+                            </div>
+                          </div>
+                        </div>
+                      </div>
+                      <div class="col">
+                        <div class="card radius-10 bg-kingdomgreen">
+                          <div class="card-body">
+                            <div class="align-items-center text-center">                             
+                              <div class="ms-auto text-white fs-2">
+                                <img src="assets/images/shareservicelogo/RSG - Logos.png" class="" width="45" height="auto" alt=""/>
+                              </div>
+                              <div class="">
+                                <p class="mb-1 text-white ">Corporate Profile</p>
+                              </div>
+                            </div>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                </div>
+                <div class="card radius-10 p-3">
+                  <!-- <div class="d-flex align-items-center mb-3">
+                    <h6 class="mb-0">Join the Talk</h6>
+                  </div>                  -->
+                    <div class="accordion">
+                      <div class="accordion-item">
+                        <h2 class="accordion-header">
+                          <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#collapsejointalk" aria-expanded="true" aria-controls="collapsejointalk" aria-label="">
+                            Join the Talk
+                          </button>
+                        </h2>
+                        <!-- <hr> -->
+                        <div id="collapsejointalk" class="accordion-collapse collapse show mt-2" data-bs-parent=".accordion">
+                          <div class="row row-cols-1 row-cols-sm-2 row-cols-md-4 row-cols-xl-4 row-cols-xxl-4">
+                            <div class="col">
+                              <div class="card radius-10 ">
+                                <a href="https://teams.microsoft.com/v2/?lm=deeplink&lmsrc=homePageWeb&cmpid=WebSignIn&culture=en-us&country=us"
+                                  target="_blank" style="text-decoration: none; color: inherit;">
+                                <div class="card-body text-center">
+                                  <div class="align-items-center ">
+                                    <div class=" text-white">
+                                      <img src="assets/images/shareservicelogo/ms_teams.png" class="" width="45" height="auto" alt="" />
+                                    </div>
+                                    <div class="">
+                                      <p class="mb-1">My Teams</p>
+                                    </div>
+                                  </div>
+                                </div>
+                                </a>
+                              </div>
+                            </div>
+                            <div class="col">
+                              <div class="card radius-10 ">
+                                <div class="card-body">
+                                  <div class="align-items-center text-center">
+                                    <div class="text-white">
+                                      <img src="assets/images/shareservicelogo/ms_outlook.png" class="" width="45" height="auto" alt="" />
+                                    </div>
+                                    <div class="">
+                                      <p class="mb-1">My Inbox</p>
+                                    </div>
+                                  </div>
+                                </div>
+                              </div>
+                            </div>
+                            <div class="col">
+                              <div class="card radius-10 ">
+                                <div class="card-body">
+                                  <div class="align-items-center text-center">
+                                    <div class=" text-white">
+                                      <img src="assets/images/shareservicelogo/ms_office.png" class="" width="45" height="auto" alt="" />
+                                    </div>
+                                    <div class="">
+                                      <p class="mb-1">Office</p>
+                                    </div>
+                                  </div>
+                                </div>
+                              </div>
+                            </div>
+                            <div class="col">
+                              <div class="card radius-10 ">
+                                <div class="card-body">
+                                  <div class="align-items-center text-center">
+                                    <div class=" text-white">
+                                      <img src="assets/images/shareservicelogo/ms_sd.png" class="" width="45" height="auto" alt="" />
+                                    </div>
+                                    <div class="">
+                                      <p class="mb-1">My Tasks</p>
+                                    </div>
+                                  </div>
+                                </div>
+                              </div>
+                            </div>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                </div>
+              </div>
+            </div>
+            
+          </div>         
+          <div class="col-12 col-lg-3 col-xl-3 ">
+            <div class="card radius-10 w-100 ">
+              <div  class="card-body">
+                <div class="accordion">
+                  <div class="accordion-item">
+                    <h2 class="accordion-header mb-2">
+                      <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#collapseOne" aria-expanded="true" aria-controls="collapseOne" aria-label="">
+                        Cybersecurity Awareness
+                      </button>
+                    </h2>
+                    <!-- Accordion body -->
+                    <div id="collapseOne" class="accordion-collapse collapse show" data-bs-parent=".accordion">
+                      <div class="row row-cols-3 row-cols-sm-3 row-cols-md-4 row-cols-xl-4 row-cols-xxl-4 g-3">
+                        <div class="col" data-bs-toggle="modal" data-bs-target="#exampleSuccessModal">
+                          <div class="card radius-10 shadow-none mb-0">
+                            <!-- <div class="card-body"> -->
+                              <div class="text-center">
+                                <div class="fs-2 text-success">
+                                  <!-- <ion-icon name="card-sharp" role="img" class="md hydrated" aria-label="card sharp">
+                                  </ion-icon> -->
+                                  <img src="assets/images/Cybersecurity/SecurityPosters19.png" height="30px"/>
+                                </div>
+                                <!-- <p class="mb-0">Archives</p> -->
+                              </div>
+                            <!-- </div> -->
+                          </div>
+                        </div>
+                        <div class="col" data-bs-toggle="modal" data-bs-target="#exampleSuccessModal2">                        
+                          <div class="card radius-10 shadow-none mb-0">
+                            <!-- <div class="card-body bg-light-success"> -->
+                              <div class="text-center">
+                                <div class="fs-2 text-success">
+                                  <!-- <ion-icon name="card-sharp" role="img" class="md hydrated" aria-label="card sharp">
+                                  </ion-icon> -->
+                                  <img src="assets/images/Cybersecurity/SecurityPosters20.png" height="30px" />
+                                </div>
+                                <!-- <p class="mb-0 mt-2">Bookmark</p> -->
+                              </div>
+                            <!-- </div> -->
+                          </div>
+                        </div>
+                        <div class="col" data-bs-toggle="modal" data-bs-target="#exampleSuccessModal3">
+                          <div class="card radius-10 shadow-none mb-0">
+                            <!-- <div class="card-body"> -->
+                              <div class="text-center text-white">
+                                <div class="fs-2 text-success">
+                                  <!-- <ion-icon name="card-sharp" role="img" class="md hydrated" aria-label="card sharp">
+                                  </ion-icon> -->
+                                  <img src="assets/images/Cybersecurity/SecurityPosters21.png" height="30px" />
+                                </div>
+                                <!-- <p class="mb-0 mt-2">Files</p> -->
+                              </div>
+                            <!-- </div> -->
+                          </div>
+                        </div>
+                        <div class="col" data-bs-toggle="modal" data-bs-target="#exampleSuccessModal4">
+                          <div class="card radius-10 shadow-none mb-0">
+                            <!-- <div class="card-body"> -->
+                            <div class="text-center">
+                              <div class="fs-2 text-success">
+                                <!-- <ion-icon name="card-sharp" role="img" class="md hydrated" aria-label="card sharp">
+                                </ion-icon> -->
+                                <img src="assets/images/Cybersecurity/SecurityPosters22.png" height="30px" />
+                              </div>
+                              <!-- <p class="mb-0 mt-2">Files</p> -->
+                            </div>
+                            <!-- </div> -->
+                          </div>
+                        </div>
+                        <div class="col" data-bs-toggle="modal" data-bs-target="#exampleSuccessModal5">
+                          <div class="card radius-10 shadow-none mb-0">
+                            <!-- <div class="card-body"> -->
+                            <div class="text-center">
+                              <div class="fs-2 text-success">
+                                
+                                <img src="assets/images/Cybersecurity/SecurityPosters23.png" height="30px" />
+                              </div>
+                            </div>
+                            <!-- </div> -->
+                          </div>
+                        </div>
+                        <div class="col" data-bs-toggle="modal" data-bs-target="#exampleSuccessModal6">
+                          <div class="card radius-10 shadow-none mb-0">
+                            <div class="text-center">
+                              <div class="fs-2 text-success">                              
+                                <img src="assets/images/Cybersecurity/SecurityPosters24.png" height="30px" />
+                              </div>
+                            </div>
+                          </div>
+                        </div>
+                        <div class="col" data-bs-toggle="modal" data-bs-target="#exampleSuccessModal7">
+                          <div class="card radius-10 shadow-none mb-0">
+                            <!-- <div class="card-body"> -->
+                            <div class="text-center">
+                              <div class="fs-2 text-success">
+                                <img src="assets/images/Cybersecurity/SecurityPosters25.png" height="30px" />
+                              </div>
+                            </div>
+                            <!-- </div> -->
+                          </div>
+                        </div>
+                        <div class="col" data-bs-toggle="modal" data-bs-target="#exampleSuccessModal8">
+                        <div class="card radius-4 bg-teal mb-0">
+                          <div class="justify-content-center d-flex">
+                            <div class="text-success bg-teal radius-4 py-2">
+                                  <img src="assets/images/Cybersecurity/SecurityPosters-02.jpg" height="25px" width="35px" />
+                                </div>
+                              </div>
+                          </div>
+                        </div>
+                        <div class="col" data-bs-toggle="modal" data-bs-target="#exampleSuccessModal9">
+                        <div class="card radius-4 bg-teal mb-0">
+                          <div class="justify-content-center d-flex">
+                            <div class="text-success bg-teal radius-4 py-2">
+                                <img src="assets/images/Cybersecurity/SecurityPosters-03.jpg" height="25px" width="35px"/>
+                              </div>
+                            </div>
+                          </div>
+                        </div>
+                        <div class="col" data-bs-toggle="modal" data-bs-target="#exampleSuccessModal10">
+                        <div class="card radius-4 bg-teal mb-0">
+                          <div class="justify-content-center d-flex">
+                            <div class="text-success bg-teal radius-4 py-2">
+                                <img src="assets/images/Cybersecurity/SecurityPosters-04.jpg" height="25px" width="35px" />
+                              </div>
+                            </div>
+                          </div>
+                        </div>
+                        <div class="col" data-bs-toggle="modal" data-bs-target="#exampleSuccessModal11">
+                        <div class="card radius-4 bg-teal mb-0">
+                          <div class="justify-content-center d-flex">
+                            <div class="text-success bg-teal radius-4 py-2">
+                                <img src="assets/images/Cybersecurity/SecurityPosters-05.jpg" height="25px" width="35px" />
+                              </div>
+                            </div>
+                          </div>
+                        </div>
+                        <div class="col" data-bs-toggle="modal" data-bs-target="#exampleSuccessModal12">
+                          <div class="card radius-4 bg-teal mb-0">
+                            <div class="justify-content-center d-flex">
+                              <div class="text-success bg-teal radius-4 py-2">
+                                  <img src="assets/images/Cybersecurity/SecurityPosters-06.jpg" height="25px" width="35px" />
+                              </div>
+                            </div>
+                          </div>
+                        </div>
+                        <div class="col" data-bs-toggle="modal" data-bs-target="#exampleSuccessModal13">
+                          <div class="card radius-4 bg-teal mb-0">
+                            <div class="justify-content-center d-flex">
+                              <div class="text-success bg-teal radius-4 py-2">
+                                  <img src="assets/images/Cybersecurity/SecurityPosters-07.jpg" height="25px" width="35px" />
+                              </div>
+                            </div>
+                          </div>
+                        </div>
+                        <div class="col" data-bs-toggle="modal" data-bs-target="#exampleSuccessModal14">
+                        <div class="card radius-4 bg-teal mb-0">
+                          <div class="justify-content-center d-flex">
+                            <div class="text-success bg-teal radius-4 py-2">
+                                  <img src="assets/images/Cybersecurity/SecurityPosters-08.jpg" height="25px" width="35px" />
+                              </div>
+                            </div>
+                          </div>
+                        </div>
+                        <div class="col" data-bs-toggle="modal" data-bs-target="#exampleSuccessModal15">
+                          <div class="card radius-4 bg-teal mb-0">
+                            <div class="justify-content-center d-flex">
+                              <div class="text-success bg-teal radius-4 py-2">
+                                  <img src="assets/images/Cybersecurity/SecurityPosters-09.jpg" height="25px" width="35px" />
+                              </div>
+                            </div>
+                          </div>
+                        </div>
+                        <div class="col" data-bs-toggle="modal" data-bs-target="#exampleSuccessModal16">
+                          <div class="card radius-4 bg-teal mb-0">
+                            <div class="justify-content-center d-flex">
+                              <div class="text-success bg-teal radius-4 py-2">
+                                  <img src="assets/images/Cybersecurity/SecurityPosters-10.jpg" height="25px" width="35px" />
+                              </div>
+                            </div>
+                          </div>
+                        </div>
+                        <div class="col" data-bs-toggle="modal" data-bs-target="#exampleSuccessModal17">
+                        <div class="card radius-4 bg-teal mb-0">
+                          <div class="justify-content-center d-flex">
+                            <div class="text-success bg-teal radius-4 py-2">
+                                  <img src="assets/images/Cybersecurity/SecurityPosters-11.jpg" height="25px" width="35px" />
+                              </div>
+                            </div>
+                          </div>
+                        </div>
+                        <div class="col" data-bs-toggle="modal" data-bs-target="#exampleSuccessModal18">
+                          <div class="card radius-4 bg-teal mb-0">
+                            <div class="justify-content-center d-flex">
+                              <div class="text-success bg-teal radius-4 py-2">
+                                  <img src="assets/images/Cybersecurity/SecurityPosters-12.jpg" height="25px" width="35px" />
+                              </div>
+                            </div>
+                          </div>
+                        </div>
+                        <div class="col" data-bs-toggle="modal" data-bs-target="#exampleSuccessModal19">
+                        <div class="card radius-4 bg-teal mb-0">
+                          <div class="justify-content-center d-flex">
+                            <div class="text-success bg-teal radius-4 py-2">
+                                  <img src="assets/images/Cybersecurity/SecurityPosters-13.jpg" height="25px" width="35px" />
+                              </div>
+                            </div>
+                          </div>
+                        </div>
+                        <div class="col" data-bs-toggle="modal" data-bs-target="#exampleSuccessModal20">
+                        <div class="card radius-4 bg-teal mb-0">
+                          <div class="justify-content-center d-flex">
+                            <div class="text-success bg-teal radius-4 py-2">
+                                  <img src="assets/images/Cybersecurity/SecurityPosters-14.jpg" height="25px" width="35px" />
+                              </div>
+                            </div>
+                          </div>
+                        </div>
+                        <div class="col" data-bs-toggle="modal" data-bs-target="#exampleSuccessModal21">
+                          <div class="card radius-4 bg-teal mb-0">
+                            <div class="justify-content-center d-flex">
+                              <div class="text-success bg-teal radius-4 py-2">
+                                  <img src="assets/images/Cybersecurity/SecurityPosters-15.jpg" height="25px" width="35px"/>
+                              </div>
+                            </div>
+                          </div>
+                        </div>
+                        <div class="col" data-bs-toggle="modal" data-bs-target="#exampleSuccessModal22">
+                          <div class="card radius-4 bg-teal mb-0">
+                            <div class="justify-content-center d-flex">
+                              <div class="text-success bg-teal radius-4 py-2">
+                                  <img src="assets/images/Cybersecurity/SecurityPosters-16.jpg" height="25px" width="35px" />
+                              </div>
+                            </div>
+                          </div>
+                        </div>
+                        <div class="col" data-bs-toggle="modal" data-bs-target="#exampleSuccessModal23">
+                          <div class="card radius-4 bg-teal mb-0">
+                            <div class="justify-content-center d-flex">
+                              <div class="text-success bg-teal radius-4 py-2">
+                                  <img src="assets/images/Cybersecurity/SecurityPosters-17.jpg" height="25px" width="35px"/>
+                              </div>
+                            </div>
+                          </div>
+                        </div>
+                      <div class="col" data-bs-toggle="modal" data-bs-target="#exampleSuccessModal24">
+                        <div class="card radius-4 bg-teal mb-0">
+                          <div class="justify-content-center d-flex">
+                            <div class=" text-success radius-4 py-2">                             
+                                <img src="assets/images/Cybersecurity/SecurityPosters-18.jpg" height="25px" width="35px"/>
+                            </div>
+                          </div>
+                        </div>
+                      </div>
+                        <div class="col" data-bs-toggle="modal" data-bs-target="#exampleSuccessModal25">
+                          <div class="card radius-4 bg-teal mb-0">
+                            <div class=" justify-content-center d-flex">
+                              <div class=" text-success bg-teal radius-4 py-2">
+                                  <img src="assets/images/Cybersecurity/SecurityPosters-01.jpg" height="25px" width="35px" data-bs-toggle="tooltip" data-bs-placement="top" title="Security Posters"/>
+                              </div>
+                            </div>
+                          </div>
+                        </div>
+                        
+                       
+                        <div class="col">
+                          <!-- Modal 01-->
+                          <div class="modal fade" id="exampleSuccessModal" tabindex="-1" aria-hidden="true">
+                            <div class="modal-dialog modal-xl">
+                              <div class="modal-content bg-darkteal">
+                                <div class="modal-header">
+                                  <h5 class="modal-title text-white">Misk Employees</h5>
+                                  <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                                </div>
+                                <img src="assets/images/Cybersecurity/SecurityPosters19.png" width="" height="" alt="" />
+                                <div class="modal-footer">
+                                  <button type="button" class="btn btn-light" data-bs-dismiss="modal">Close</button>
+                                </div>
+                              </div>
+                            </div>
+                          </div>
+                          <!-- Modal 02-->
+                          <div class="modal fade" id="exampleSuccessModal2" tabindex="-1" aria-hidden="true">
+                            <div class="modal-dialog modal-xl">
+                              <div class="modal-content bg-darkteal">
+                                <div class="modal-header">
+                                  <h5 class="modal-title text-white">RSG Employees SecurityPosters</h5>
+                                  <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                                </div>
+                                <img src="assets/images/Cybersecurity/SecurityPosters20.png" width="" height="" alt="" />
+                                <div class="modal-footer">
+                                  <button type="button" class="btn btn-light" data-bs-dismiss="modal">Close</button>
+                                </div>
+                              </div>
+                            </div>
+                          </div>
+                          <!-- Modal 03-->
+                          <div class="modal fade" id="exampleSuccessModal3" tabindex="-1" aria-hidden="true">
+                            <div class="modal-dialog modal-xl">
+                              <div class="modal-content bg-darkteal">
+                                <div class="modal-header">
+                                  <h5 class="modal-title text-white">RSG Employees SecurityPosters</h5>
+                                  <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                                </div>
+                                <img src="assets/images/Cybersecurity/SecurityPosters21.png" width="" height="" alt="" />
+                                <div class="modal-footer">
+                                  <button type="button" class="btn btn-light" data-bs-dismiss="modal">Close</button>
+                                </div>
+                              </div>
+                            </div>
+                          </div>
+                          <!-- Modal 04-->
+                          <div class="modal fade" id="exampleSuccessModal4" tabindex="-1" aria-hidden="true">
+                            <div class="modal-dialog modal-xl">
+                              <div class="modal-content bg-darkteal">
+                                <div class="modal-header">
+                                  <h5 class="modal-title text-white">RSG Employees SecurityPosters</h5>
+                                  <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                                </div>
+                                <img src="assets/images/Cybersecurity/SecurityPosters22.png" width="" height="" alt="" />
+                                <div class="modal-footer">
+                                  <button type="button" class="btn btn-light" data-bs-dismiss="modal">Close</button>
+                                </div>
+                              </div>
+                            </div>
+                          </div>
+                          <!-- Modal 05-->
+                          <div class="modal fade" id="exampleSuccessModal5" tabindex="-1" aria-hidden="true">
+                            <div class="modal-dialog modal-xl">
+                              <div class="modal-content bg-darkteal">
+                                <div class="modal-header">
+                                  <h5 class="modal-title text-white">RSG Employees SecurityPosters</h5>
+                                  <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                                </div>
+                                <img src="assets/images/Cybersecurity/SecurityPosters23.png" width="" height="" alt="" />
+                                <div class="modal-footer">
+                                  <button type="button" class="btn btn-light" data-bs-dismiss="modal">Close</button>
+                                </div>
+                              </div>
+                            </div>
+                          </div>
+                          <!-- Modal 06-->
+                          <div class="modal fade" id="exampleSuccessModal6" tabindex="-1" aria-hidden="true">
+                            <div class="modal-dialog modal-xl">
+                              <div class="modal-content bg-darkteal">
+                                <div class="modal-header">
+                                  <h5 class="modal-title text-white">RSG Employees SecurityPosters</h5>
+                                  <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                                </div>
+                                <img src="assets/images/Cybersecurity/SecurityPosters24.png" width="" height="" alt="" />
+                                <div class="modal-footer">
+                                  <button type="button" class="btn btn-light" data-bs-dismiss="modal">Close</button>
+                                </div>
+                              </div>
+                            </div>
+                          </div>
+                          <!-- Modal 07-->
+                          <div class="modal fade" id="exampleSuccessModal7" tabindex="-1" aria-hidden="true">
+                            <div class="modal-dialog modal-xl">
+                              <div class="modal-content bg-darkteal">
+                                <div class="modal-header">
+                                  <h5 class="modal-title text-white">RSG Employees SecurityPosters</h5>
+                                  <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                                </div>
+                                <img src="assets/images/Cybersecurity/SecurityPosters25.png" width="" height="" alt="" />
+                                <div class="modal-footer">
+                                  <button type="button" class="btn btn-light" data-bs-dismiss="modal">Close</button>
+                                </div>
+                              </div>
+                            </div>
+                          </div>
+                          <!-- Modal 08-->
+                          <div class="modal fade" id="exampleSuccessModal8" tabindex="-1" aria-hidden="true">
+                            <div class="modal-dialog modal-xl">
+                              <div class="modal-content bg-darkteal">
+                                <div class="modal-header">
+                                  <h5 class="modal-title text-white">RSG Employees SecurityPosters</h5>
+                                  <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                                </div>
+                                <img src="assets/images/Cybersecurity/SecurityPosters-02.jpg" width="" height="" alt="" />
+                                <div class="modal-footer">
+                                  <button type="button" class="btn btn-light" data-bs-dismiss="modal">Close</button>
+                                </div>
+                              </div>
+                            </div>
+                          </div>
+                          <!-- Modal 09-->
+                          <div class="modal fade" id="exampleSuccessModal9" tabindex="-1" aria-hidden="true">
+                            <div class="modal-dialog modal-xl">
+                              <div class="modal-content bg-darkteal">
+                                <div class="modal-header">
+                                  <h5 class="modal-title text-white">RSG Employees SecurityPosters</h5>
+                                  <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                                </div>
+                                <img src="assets/images/Cybersecurity/SecurityPosters-03.jpg" width="" height="" alt="" />
+                                <div class="modal-footer">
+                                  <button type="button" class="btn btn-light" data-bs-dismiss="modal">Close</button>
+                                </div>
+                              </div>
+                            </div>
+                          </div>
+                          <!-- Modal 10-->
+                          <div class="modal fade" id="exampleSuccessModal10" tabindex="-1" aria-hidden="true">
+                            <div class="modal-dialog modal-xl">
+                              <div class="modal-content bg-darkteal">
+                                <div class="modal-header">
+                                  <h5 class="modal-title text-white">RSG Employees SecurityPosters</h5>
+                                  <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                                </div>
+                                <img src="assets/images/Cybersecurity/SecurityPosters-04.jpg" width="" height="" alt="" />
+                                <div class="modal-footer">
+                                  <button type="button" class="btn btn-light" data-bs-dismiss="modal">Close</button>
+                                </div>
+                              </div>
+                            </div>
+                          </div>
+                          <!-- Modal 11-->
+                          <div class="modal fade" id="exampleSuccessModal11" tabindex="-1" aria-hidden="true">
+                            <div class="modal-dialog modal-xl">
+                              <div class="modal-content bg-darkteal">
+                                <div class="modal-header">
+                                  <h5 class="modal-title text-white">RSG Employees SecurityPosters</h5>
+                                  <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                                </div>
+                                <img src="assets/images/Cybersecurity/SecurityPosters-05.jpg" width="" height="" alt="" />
+                                <div class="modal-footer">
+                                  <button type="button" class="btn btn-light" data-bs-dismiss="modal">Close</button>
+                                </div>
+                              </div>
+                            </div>
+                          </div>
+                          <!-- Modal 12-->
+                          <div class="modal fade" id="exampleSuccessModal12" tabindex="-1" aria-hidden="true">
+                            <div class="modal-dialog modal-xl">
+                              <div class="modal-content bg-darkteal">
+                                <div class="modal-header">
+                                  <h5 class="modal-title text-white">RSG Employees SecurityPosters</h5>
+                                  <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                                </div>
+                                <img src="assets/images/Cybersecurity/SecurityPosters-06.jpg" width="" height="" alt="" />
+                                <div class="modal-footer">
+                                  <button type="button" class="btn btn-light" data-bs-dismiss="modal">Close</button>
+                                </div>
+                              </div>
+                            </div>
+                          </div>
+                          <!-- Modal 13-->
+                          <div class="modal fade" id="exampleSuccessModal13" tabindex="-1" aria-hidden="true">
+                            <div class="modal-dialog modal-xl">
+                              <div class="modal-content bg-darkteal">
+                                <div class="modal-header">
+                                  <h5 class="modal-title text-white">RSG Employees SecurityPosters</h5>
+                                  <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                                </div>
+                                <img src="assets/images/Cybersecurity/SecurityPosters-07.jpg" width="" height="" alt="" />
+                                <div class="modal-footer">
+                                  <button type="button" class="btn btn-light" data-bs-dismiss="modal">Close</button>
+                                </div>
+                              </div>
+                            </div>
+                          </div>
+                          <!-- Modal 14-->
+                          <div class="modal fade" id="exampleSuccessModal14" tabindex="-1" aria-hidden="true">
+                            <div class="modal-dialog modal-xl">
+                              <div class="modal-content bg-darkteal">
+                                <div class="modal-header">
+                                  <h5 class="modal-title text-white">RSG Employees SecurityPosters</h5>
+                                  <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                                </div>
+                                <img src="assets/images/Cybersecurity/SecurityPosters-08.jpg" width="" height="" alt="" />
+                                <div class="modal-footer">
+                                  <button type="button" class="btn btn-light" data-bs-dismiss="modal">Close</button>
+                                </div>
+                              </div>
+                            </div>
+                          </div>
+                          <!-- Modal 15-->
+                          <div class="modal fade" id="exampleSuccessModal15" tabindex="-1" aria-hidden="true">
+                            <div class="modal-dialog modal-xl">
+                              <div class="modal-content bg-darkteal">
+                                <div class="modal-header">
+                                  <h5 class="modal-title text-white">RSG Employees SecurityPosters</h5>
+                                  <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                                </div>
+                                <img src="assets/images/Cybersecurity/SecurityPosters-09.jpg" width="" height="" alt="" />
+                                <div class="modal-footer">
+                                  <button type="button" class="btn btn-light" data-bs-dismiss="modal">Close</button>
+                                </div>
+                              </div>
+                            </div>
+                          </div>
+                          <!-- Modal 16-->
+                          <div class="modal fade" id="exampleSuccessModal16" tabindex="-1" aria-hidden="true">
+                            <div class="modal-dialog modal-xl">
+                              <div class="modal-content bg-darkteal">
+                                <div class="modal-header">
+                                  <h5 class="modal-title text-white">RSG Employees SecurityPosters</h5>
+                                  <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                                </div>
+                                <img src="assets/images/Cybersecurity/SecurityPosters-10.jpg" width="" height="" alt="" />
+                                <div class="modal-footer">
+                                  <button type="button" class="btn btn-light" data-bs-dismiss="modal">Close</button>
+                                </div>
+                              </div>
+                            </div>
+                          </div>
+                          <!-- Modal 17-->
+                          <div class="modal fade" id="exampleSuccessModal17" tabindex="-1" aria-hidden="true">
+                            <div class="modal-dialog modal-xl">
+                              <div class="modal-content bg-darkteal">
+                                <div class="modal-header">
+                                  <h5 class="modal-title text-white">RSG Employees SecurityPosters</h5>
+                                  <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                                </div>
+                                <img src="assets/images/Cybersecurity/SecurityPosters-11.jpg" width="" height="" alt="" />
+                                <div class="modal-footer">
+                                  <button type="button" class="btn btn-light" data-bs-dismiss="modal">Close</button>
+                                </div>
+                              </div>
+                            </div>
+                          </div>
+                          <!-- Modal 18-->
+                          <div class="modal fade" id="exampleSuccessModal18" tabindex="-1" aria-hidden="true">
+                            <div class="modal-dialog modal-xl">
+                              <div class="modal-content bg-darkteal">
+                                <div class="modal-header">
+                                  <h5 class="modal-title text-white">RSG Employees SecurityPosters</h5>
+                                  <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                                </div>
+                                <img src="assets/images/Cybersecurity/SecurityPosters-12.jpg" width="" height="" alt="" />
+                                <div class="modal-footer">
+                                  <button type="button" class="btn btn-light" data-bs-dismiss="modal">Close</button>
+                                </div>
+                              </div>
+                            </div>
+                          </div>
+                          <!-- Modal 19-->
+                          <div class="modal fade" id="exampleSuccessModal19" tabindex="-1" aria-hidden="true">
+                            <div class="modal-dialog modal-xl">
+                              <div class="modal-content bg-darkteal">
+                                <div class="modal-header">
+                                  <h5 class="modal-title text-white">RSG Employees SecurityPosters</h5>
+                                  <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                                </div>
+                                <img src="assets/images/Cybersecurity/SecurityPosters-13.jpg" width="" height="" alt="" />
+                                <div class="modal-footer">
+                                  <button type="button" class="btn btn-light" data-bs-dismiss="modal">Close</button>
+                                </div>
+                              </div>
+                            </div>
+                          </div>
+                          <!-- Modal 20-->
+                          <div class="modal fade" id="exampleSuccessModal20" tabindex="-1" aria-hidden="true">
+                            <div class="modal-dialog modal-xl">
+                              <div class="modal-content bg-darkteal">
+                                <div class="modal-header">
+                                  <h5 class="modal-title text-white">RSG Employees SecurityPosters</h5>
+                                  <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                                </div>
+                                <img src="assets/images/Cybersecurity/SecurityPosters-14.jpg" width="" height="" alt="" />
+                                <div class="modal-footer">
+                                  <button type="button" class="btn btn-light" data-bs-dismiss="modal">Close</button>
+                                </div>
+                              </div>
+                            </div>
+                          </div>
+                          <!-- Modal 21-->
+                          <div class="modal fade" id="exampleSuccessModal21" tabindex="-1" aria-hidden="true">
+                            <div class="modal-dialog modal-xl">
+                              <div class="modal-content bg-darkteal">
+                                <div class="modal-header">
+                                  <h5 class="modal-title text-white">RSG Employees SecurityPosters</h5>
+                                  <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                                </div>
+                                <img src="assets/images/Cybersecurity/SecurityPosters-15.jpg" width="" height="" alt="" />
+                                <div class="modal-footer">
+                                  <button type="button" class="btn btn-light" data-bs-dismiss="modal">Close</button>
+                                </div>
+                              </div>
+                            </div>
+                          </div>
+                          <!-- Modal 22-->
+                          <div class="modal fade" id="exampleSuccessModal22" tabindex="-1" aria-hidden="true">
+                            <div class="modal-dialog modal-xl">
+                              <div class="modal-content bg-darkteal">
+                                <div class="modal-header">
+                                  <h5 class="modal-title text-white">RSG Employees SecurityPosters</h5>
+                                  <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                                </div>
+                                <img src="assets/images/Cybersecurity/SecurityPosters-16.jpg" width="" height="" alt="" />
+                                <div class="modal-footer">
+                                  <button type="button" class="btn btn-light" data-bs-dismiss="modal">Close</button>
+                                </div>
+                              </div>
+                            </div>
+                          </div>
+                          <!-- Modal 23-->
+                          <div class="modal fade" id="exampleSuccessModal23" tabindex="-1" aria-hidden="true">
+                            <div class="modal-dialog modal-xl">
+                              <div class="modal-content bg-darkteal">
+                                <div class="modal-header">
+                                  <h5 class="modal-title text-white">RSG Employees SecurityPosters</h5>
+                                  <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                                </div>
+                                <img src="assets/images/Cybersecurity/SecurityPosters-17.jpg" width="" height="" alt="" />
+                                <div class="modal-footer">
+                                  <button type="button" class="btn btn-light" data-bs-dismiss="modal">Close</button>
+                                </div>
+                              </div>
+                            </div>
+                          </div>
+                          <!-- Modal 24-->
+                          <div class="modal fade" id="exampleSuccessModal24" tabindex="-1" aria-hidden="true">
+                            <div class="modal-dialog modal-xl">
+                              <div class="modal-content bg-darkteal">
+                                <div class="modal-header">
+                                  <h5 class="modal-title text-white">RSG Employees SecurityPosters</h5>
+                                  <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                                </div>
+                                <img src="assets/images/Cybersecurity/SecurityPosters-18.jpg" width="" height="" alt="" />
+                                <div class="modal-footer">
+                                  <button type="button" class="btn btn-light" data-bs-dismiss="modal">Close</button>
+                                </div>
+                              </div>
+                            </div>
+                          </div>
+                          <!-- Modal 25-->
+                          <div class="modal fade" id="exampleSuccessModal25" tabindex="-1" aria-hidden="true">
+                            <div class="modal-dialog modal-xl">
+                              <div class="modal-content bg-darkteal">
+                                <div class="modal-header">
+                                  <h5 class="modal-title text-white">RSG Employees SecurityPosters</h5>
+                                  <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                                </div>
+                                <img src="assets/images/Cybersecurity/SecurityPosters-01.jpg" width="" height="" alt="" />
+                                <div class="modal-footer">
+                                  <button type="button" class="btn btn-light" data-bs-dismiss="modal">Close</button>
+                                </div>
+                              </div>
+                            </div>
+                          </div>                      
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <!--end row-->
+      </div>
+      <!-- end page content-->
+    </div>
+    <!--end page content wrapper-->
+
+
+    <!--start footer-->
+    <footer class="footer">
+      <div class="footer-text">
+        Release (<span id="footerVersion">1.1</span>) | Developed by. RSG IT Team | Copyright © <span id="footerYear">2026</span> Riyadh Schools Group.
+      </div>
+    </footer>
+    <!--end footer-->
+
+    <!--Start Back To Top Button-->
+    <a href="javaScript:;" class="back-to-top">
+      <ion-icon name="arrow-up-outline"></ion-icon>
+    </a>
+    <!--End Back To Top Button-->
+
+    <!--start switcher-->
+    <div class="switcher-body">
+      <button class="btn bg-kingdomgreen btn-switcher shadow-sm text-white" type="button" data-bs-toggle="offcanvas"
+        data-bs-target="#offcanvasScrolling" aria-controls="offcanvasScrolling">
+        <ion-icon name="color-palette-sharp" class="me-0"></ion-icon>
+      </button>
+      <div class="offcanvas offcanvas-end shadow border-start-0 p-2" data-bs-scroll="true" data-bs-backdrop="false"
+        tabindex="-1" id="offcanvasScrolling">
+        <div class="offcanvas-header border-bottom">
+          <h5 class="offcanvas-title" id="offcanvasScrollingLabel">Portal Customizer</h5>
+          <button type="button" class="btn-close text-reset" data-bs-dismiss="offcanvas"></button>
+        </div>
+        <div class="offcanvas-body">
+          <h6 class="mb-0">Design Variation</h6>
+          <hr>
+          <!-- <div class="form-check form-check-inline">
+            <input class="form-check-input" type="radio" name="inlineRadioOptions" id="LightTheme" value="option1">
+            <label class="form-check-label" for="LightTheme">Light</label>
+          </div> -->
+          <div class="form-check form-check-inline">
+            <input class="form-check-input" type="radio" name="inlineRadioOptions" id="DarkTheme" value="option2">
+            <label class="form-check-label" for="DarkTheme">Dark</label>
+          </div>
+          <div class="form-check form-check-inline">
+            <input class="form-check-input" type="radio" name="inlineRadioOptions" id="SemiDark" value="option3"
+              checked>
+            <label class="form-check-label" for="SemiDark">Light</label>
+          </div>
+          <hr />          
+        </div>
+      </div>
+    </div>
+    <!--end switcher-->
+    <!--start overlay-->
+    <div class="overlay nav-toggle-icon"></div>
+    <!--end overlay-->
+
+  </div>
+  <!--end wrapper-->
+
+  <!-- JS Files-->
+  <script src="assets/js/jquery.min.js"></script>
+  <script src="assets/plugins/simplebar/js/simplebar.min.js"></script>
+  <script src="assets/plugins/metismenu/js/metisMenu.min.js"></script>
+  <script src="assets/js/bootstrap.bundle.min.js"></script>
+  <script type="module" src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.esm.js"></script>
+  <!--plugins-->
+  <script src="assets/plugins/perfect-scrollbar/js/perfect-scrollbar.js"></script>
+  <!-- Main JS-->
+  <script src="assets/js/main.js"></script>
+  <script src="assets/js/vendor/msal-browser.min.js"></script>
+  <script src="assets/js/config.js?v=1.1"></script>
+  <script src="assets/js/auth.js?v=1.1"></script>
+  <script>
+  document.addEventListener('DOMContentLoaded', function () {
+      const ionIcons = document.querySelectorAll('ion-icon');
+
+      ionIcons.forEach(icon => {
+        icon.removeAttribute('title');
+      });
+    });
+    var tooltipTriggerList = [].slice.call(document.querySelectorAll('[data-bs-toggle="tooltip"]'));
+      var tooltipList = tooltipTriggerList.map(function (tooltipTriggerEl) {
+        return new bootstrap.Tooltip(tooltipTriggerEl);
+      });
+  </script>
+</body>
+</html>
