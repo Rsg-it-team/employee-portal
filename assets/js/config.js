@@ -1,25 +1,36 @@
 /* =========================================================
-   RSG Portal – settings. This is the ONLY file you normally edit
-   after deployment (besides index.html content).
+   RSG Employee Portal – settings
+   This is the only JavaScript file you normally edit.
+   After changing it: commit + push (Azure deploys in ~1–2 min).
    ========================================================= */
 window.RSG_CONFIG = {
-  // Shown in the footer and used as the cache-busting version.
-  version: "1.1",
+  // Shown in the footer. Also add it to the ?v= of portal.css / portal.js / config.js / data files
+  // in index.html whenever you change those files, so browsers fetch the new copy.
+  version: "1.3",
 
-  // Microsoft Entra ID (Azure AD) app registration – see deployment guide, step 1.
+  // ---- Microsoft sign-in (Entra ID app registration – see README, step 2) ----
   entra: {
     clientId: "00000000-0000-0000-0000-000000000000", // Application (client) ID
-    tenantId: "00000000-0000-0000-0000-000000000000"  // Directory (tenant) ID
+    tenantId: "00000000-0000-0000-0000-000000000000", // Directory (tenant) ID
+    domainHint: "rsg.org.sa"                           // skips the "pick an account" screen
+  },
+  // Both must be added as "Single-page application" redirect URIs in the app registration, exactly.
+  redirectUri: window.location.origin + "/",
+  silentRedirectUri: window.location.origin + "/blank.html",
+
+  // ---- Weather in the greeting card ----
+  weather: {
+    enabled: true,
+    useDeviceLocation: true,          // browser asks once per laptop; if refused → default city
+    city: { name: "Riyadh", lat: 24.7136, lon: 46.6753 }
   },
 
-  // MUST exactly match a "Single-page application" redirect URI in the app registration.
-  // Default = the folder this page is served from (works for https://portal.example.com/).
-  redirectUri: window.location.origin + window.location.pathname.replace(/[^/]*$/, ""),
+  // ---- "One Minute From the CEO" ----
+  ceoVideo: {
+    src: "assets/media/ceo-message.mp4",   // MP4 (H.264), 720p, under ~15 MB. Can also be a full https:// URL.
+    poster: "assets/media/ceo-poster.jpg"  // shown before the video plays and if the file is missing
+  },
 
-  // Greeting card
-  showWeather: true,
-  city: { name: "Riyadh", lat: 24.7136, lon: 46.6753 },
-
-  // Text used when nobody is signed in (e.g. first visit / SSO unavailable)
+  // Text used when nobody is signed in yet
   fallbackName: "Welcome"
 };
