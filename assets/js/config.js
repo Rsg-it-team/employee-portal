@@ -10,9 +10,9 @@ window.RSG_CONFIG = {
 
   // ---- Microsoft sign-in (Entra ID app registration – see README, step 2) ----
   entra: {
-    clientId: "00000000-0000-0000-0000-000000000000", // Application (client) ID
-    tenantId: "00000000-0000-0000-0000-000000000000", // Directory (tenant) ID
-    domainHint: "rsg.org.sa"                           // skips the "pick an account" screen
+    clientId: "2937aa53-2b97-40a1-82f1-c75e18fd8395", // Application (client) ID
+    tenantId: "2fc536ce-c25a-47c4-b15a-879e4354fcdf", // Directory (tenant) ID
+    domainHint: "rsg.org.sa", // skips the "pick an account" screen
   },
   // Both must be added as "Single-page application" redirect URIs in the app registration, exactly.
   redirectUri: window.location.origin + "/",
@@ -21,16 +21,16 @@ window.RSG_CONFIG = {
   // ---- Weather in the greeting card ----
   weather: {
     enabled: true,
-    useDeviceLocation: true,          // browser asks once per laptop; if refused → default city
-    city: { name: "Riyadh", lat: 24.7136, lon: 46.6753 }
+    useDeviceLocation: true, // browser asks once per laptop; if refused → default city
+    city: { name: "Riyadh", lat: 24.7136, lon: 46.6753 },
   },
 
   // ---- "One Minute From the CEO" ----
   ceoVideo: {
-    src: "assets/media/ceo-message.mp4",   // MP4 (H.264), 720p, under ~15 MB. Can also be a full https:// URL.
-    poster: "assets/media/ceo-poster.jpg"  // shown before the video plays and if the file is missing
+    src: "assets/media/ceo-message.mp4", // MP4 (H.264), 720p, under ~15 MB. Can also be a full https:// URL.
+    poster: "assets/media/ceo-poster.jpg", // shown before the video plays and if the file is missing
   },
 
   // Text used when nobody is signed in yet
-  fallbackName: "Welcome"
+  fallbackName: "Welcome",
 };
