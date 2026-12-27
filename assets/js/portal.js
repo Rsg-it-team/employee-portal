@@ -231,13 +231,32 @@
       var modalEl = $("posterModal");
       var modal = bootstrap.Modal.getOrCreateInstance(modalEl);
       var img = $("posterImage"), title = $("posterTitle"), count = $("posterCount");
+      var dialog = modalEl.querySelector(".modal-dialog"), expandBtn = $("posterExpand");
       var cur = 0;
+      // Full page: the poster fills the screen width and scrolls (for tall A4 posters)
+      function setExpanded(on) {
+        modalEl.classList.toggle("poster-expanded", on);
+        dialog.classList.toggle("modal-fullscreen", on);
+        dialog.classList.toggle("modal-xl", !on);
+        dialog.classList.toggle("modal-dialog-centered", !on);
+        expandBtn.textContent = on ? "Fit to screen" : "Full page";
+        modalEl.querySelector(".poster-stage").scrollTop = 0;
+      }
       function show(i) {
         cur = (i + list.length) % list.length;
         img.src = folder + list[cur].image;
+        $("posterOpen").href = folder + list[cur].image;
         title.textContent = list[cur].title || "Cybersecurity Awareness";
         count.textContent = (cur + 1) + " / " + list.length;
+        modalEl.querySelector(".poster-stage").scrollTop = 0;
       }
+      expandBtn.onclick = function () { setExpanded(!modalEl.classList.contains("poster-expanded")); };
+      img.addEventListener("click", function () { setExpanded(!modalEl.classList.contains("poster-expanded")); });
+      // mark tall (A4) posters so the "Full page" button is highlighted for them
+      img.addEventListener("load", function () {
+        img.classList.toggle("is-portrait", img.naturalHeight > img.naturalWidth * 1.15);
+      });
+      modalEl.addEventListener("hidden.bs.modal", function () { setExpanded(false); });
       grid.addEventListener("click", function (ev) {
         var b = ev.target.closest(".poster-thumb");
         if (!b) return;
@@ -256,6 +275,18 @@
 
   /* ---------- 6. policies & tips & docs (assets/data/policies.js) ---------- */
   var OFFICE = /\.(docx?|xlsx?|pptx?)$/i;
+
+  // Address a document opens at in a NEW TAB:
+  //   PDF / image → the file itself (Edge shows it with its built-in viewer)
+  //   Word / Excel / PowerPoint → Microsoft's free Office web viewer
+  //   "url" items → the link as given
+  function docHref(item) {
+    if (!item.file) return item.url || "#";
+    var abs = new URL(item.file, window.location.href).href;
+    return OFFICE.test(item.file)
+      ? "https://view.officeapps.live.com/op/view.aspx?src=" + encodeURIComponent(abs)
+      : abs;
+  }
   function openDocument(item) {
     if (item.url && !item.file) { window.open(item.url, "_blank", "noopener"); return; }
     var abs = new URL(item.file, window.location.href).href;
@@ -285,7 +316,7 @@
           var lis = (g.items || []).map(function (it) {
             items.push(it);
             if (it["new"]) anyNew = true;
-            return '<li><a href="#" class="pol-doc" data-k="' + (items.length - 1) + '">' +
+            return '<li><a href="' + esc(docHref(it)) + '" target="_blank" rel="noopener" class="pol-doc" data-k="' + (items.length - 1) + '">' +
               '<span class="pol-ico">' + (it.file ? ICON.file : ICON.link) + "</span>" +
               '<span class="pol-name">' + esc(it.title) + "</span>" +
               (it["new"] ? '<span class="badge-new">New</span>' : "") + "</a></li>";
@@ -311,9 +342,8 @@
       root.addEventListener("click", function (ev) {
         var a = ev.target.closest(".pol-doc");
         if (!a) return;
-        ev.preventDefault();
+        // no preventDefault: the link itself opens the document in a new tab
         var t = bootstrap.Tooltip.getInstance(a); if (t) t.hide();
-        openDocument(items[+a.getAttribute("data-k")]);
       });
       $("docModal").addEventListener("hidden.bs.modal", function () { $("docFrame").src = "about:blank"; });
     }).catch(function (err) { root.innerHTML = '<p class="text-muted small mb-0">Documents could not be loaded: ' + esc(err.message) + '</p>'; console.warn(err); });
@@ -345,8 +375,38 @@
     });
   }
 
+  /* ---------- 8. design variation (light / dark) ---------- */
+  var THEME_KEY = "rsg.portal.theme";
+  function applyTheme(t) {
+    if (t === "dark") document.documentElement.setAttribute("data-theme", "dark");
+    else document.documentElement.removeAttribute("data-theme");
+  }
+  function initTheme() {
+    var box = $("themeSwitcher"); if (!box) return;
+    var current = "light";
+    try { current = localStorage.getItem(THEME_KEY) === "dark" ? "dark" : "light"; } catch (e) { /* ignore */ }
+    applyTheme(current);
+    [].forEach.call(box.querySelectorAll('input[name="rsgTheme"]'), function (r) {
+      r.checked = r.value === current;
+      r.addEventListener("change", function () {
+        applyTheme(r.value);
+        try { localStorage.setItem(THEME_KEY, r.value); } catch (e) { /* ignore */ }
+      });
+    });
+    var btn = $("themeToggle");
+    btn.addEventListener("click", function (ev) {
+      ev.stopPropagation();
+      var open = box.classList.toggle("open");
+      btn.setAttribute("aria-expanded", open ? "true" : "false");
+    });
+    document.addEventListener("click", function (ev) {
+      if (!box.contains(ev.target)) { box.classList.remove("open"); btn.setAttribute("aria-expanded", "false"); }
+    });
+  }
+
   /* ---------- go ---------- */
   function start() {
+    initTheme();
     initHeader();
     initIdentity();
     initWeather();

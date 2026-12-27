@@ -169,3 +169,79 @@
 .tooltip { font-family: Roboto, "Segoe UI", sans-serif; }
 .tooltip-inner { max-width: 280px; background: #0b3b3d; font-size: .8rem; padding: 6px 10px; }
 .tooltip.bs-tooltip-top .tooltip-arrow::before { border-top-color: #0b3b3d; }
+
+/* =========================================================
+   Release 1.5
+   ========================================================= */
+
+/* ---------- poster viewer: Full page mode ---------- */
+#posterModal .modal-header { gap: 8px; }
+#posterModal .modal-content { overflow: hidden; }
+#posterImage { cursor: zoom-in; }
+#posterModal #posterExpand, #posterModal #posterOpen { white-space: nowrap; }
+#posterModal:not(.poster-expanded) .modal-content:has(#posterImage.is-portrait) #posterExpand {
+  background: #fff; color: var(--rsg-dark); border-color: #fff;     /* highlight for tall posters */
+}
+#posterModal.poster-expanded .modal-content { height: 100%; display: flex; flex-direction: column; }
+#posterModal.poster-expanded .poster-stage {
+  flex: 1; overflow-y: auto; align-items: flex-start; padding: 16px 72px 24px;
+}
+#posterModal.poster-expanded #posterImage {
+  width: 100%; max-width: 1100px; max-height: none; cursor: zoom-out; margin: 0 auto;
+}
+#posterModal.poster-expanded .poster-nav { position: fixed; top: 50%; }
+
+/* ---------- design variation switcher ---------- */
+.theme-switcher { position: fixed; right: 0; top: 42%; z-index: 1040; }
+.theme-toggle {
+  width: 44px; height: 44px; border: 0; border-radius: 10px 0 0 10px;
+  background: var(--rsg-dark); color: #fff; display: flex; align-items: center; justify-content: center;
+  box-shadow: 0 4px 12px rgba(0,0,0,.18);
+}
+.theme-toggle svg { width: 22px; height: 22px; }
+.theme-panel {
+  position: absolute; right: 52px; top: 50%; transform: translateY(-50%) translateX(10px);
+  width: 220px; padding: 14px 16px; border-radius: 10px; background: #fff;
+  box-shadow: 0 8px 24px rgba(0,0,0,.15); opacity: 0; visibility: hidden; transition: all .2s;
+}
+.theme-switcher.open .theme-panel { opacity: 1; visibility: visible; transform: translateY(-50%); }
+.theme-panel h6 { font-size: .95rem; font-weight: 500; margin: 0 0 10px; padding-bottom: 8px; border-bottom: 1px solid var(--rsg-line); color: #212529; }
+.theme-option { display: inline-flex; align-items: center; gap: 6px; font-size: .88rem; cursor: pointer; color: #495057; }
+.theme-option input { accent-color: var(--rsg-teal); }
+
+/* ---------- DARK design ---------- */
+html[data-theme="dark"] { color-scheme: dark; }
+html[data-theme="dark"] body { background-color: #0e1a1c; color: #c9d4d7; }
+html[data-theme="dark"] .card { background-color: #16272b; border-color: #22383d; box-shadow: 0 2px 10px rgba(0,0,0,.35); }
+html[data-theme="dark"] h1, html[data-theme="dark"] h2, html[data-theme="dark"] h3,
+html[data-theme="dark"] h4, html[data-theme="dark"] h5, html[data-theme="dark"] h6,
+html[data-theme="dark"] .portal-card-head h6 { color: #e6eef0; }
+html[data-theme="dark"] .img-style img { background: #fff; border-radius: 12px; padding: 8px 14px; }  /* logo stays readable */
+html[data-theme="dark"] .portal-collapse::before { border-color: #c9d4d7; }
+html[data-theme="dark"] .portal-collapse:hover { background: #22383d; }
+
+html[data-theme="dark"] #userGreeting { color: #e6eef0; }
+html[data-theme="dark"] #userName { color: #3fd0c9; }
+html[data-theme="dark"] #userCard .user-meta { color: #c9d4d7; }
+html[data-theme="dark"] #userCard .user-avatar { background: #1d3237; color: #c9d4d7; }
+
+html[data-theme="dark"] .sitelinks .metismenu a { color: #c9d4d7; }
+html[data-theme="dark"] .sitelinks .metismenu a:hover { color: #3fd0c9; background: transparent; }
+html[data-theme="dark"] .weblinks-divider { border-top-color: #22383d; }
+
+html[data-theme="dark"] .talk-tile { background: #1d3237; color: #e6eef0 !important; box-shadow: none; }
+
+html[data-theme="dark"] .pol-main { color: #3fd0c9; border-bottom-color: #22383d; }
+html[data-theme="dark"] .pol-main:hover { color: #6fe3dd; }
+html[data-theme="dark"] .pol-sub { color: #e6eef0; border-bottom-color: #22383d; }
+html[data-theme="dark"] .pol-toggle::after { color: #8fa3a8; }
+html[data-theme="dark"] .pol-count { background: #1d3a3d; color: #6fe3dd; }
+html[data-theme="dark"] .pol-doc { color: #7fe0da !important; }
+html[data-theme="dark"] .pol-doc:hover { background: #1d3237; color: #b5f1ed !important; }
+html[data-theme="dark"] .pol-empty, html[data-theme="dark"] .text-muted { color: #8fa3a8 !important; }
+
+html[data-theme="dark"] .footer, html[data-theme="dark"] .wrapper .footer { background: #122125; color: #9fb2b7; border-top-color: #22383d; }
+html[data-theme="dark"] .theme-panel { background: #16272b; }
+html[data-theme="dark"] .theme-panel h6 { color: #e6eef0; border-bottom-color: #22383d; }
+html[data-theme="dark"] .theme-option { color: #c9d4d7; }
+html[data-theme="dark"] .theme-toggle { background: #08918f; }
