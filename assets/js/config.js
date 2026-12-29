@@ -6,7 +6,7 @@
 window.RSG_CONFIG = {
   // Shown in the footer. Also add it to the ?v= of portal.css / portal.js / config.js / data files
   // in index.html whenever you change those files, so browsers fetch the new copy.
-  version: "1.3",
+  version: "1.6",
 
   // ---- Microsoft sign-in (Entra ID app registration – see README, step 2) ----
   entra: {

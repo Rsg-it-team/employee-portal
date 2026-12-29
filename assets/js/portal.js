@@ -292,7 +292,7 @@
     var abs = new URL(item.file, window.location.href).href;
     var frame = $("docFrame");
     $("docTitle").textContent = item.title;
-    $("docOpen").href = abs;
+    $("docOpen").href = docHref(item);            // "Open in new tab" button
     $("docDownload").href = abs;
     $("docDownload").setAttribute("download", "");
     if (OFFICE.test(item.file)) {
@@ -342,8 +342,12 @@
       root.addEventListener("click", function (ev) {
         var a = ev.target.closest(".pol-doc");
         if (!a) return;
-        // no preventDefault: the link itself opens the document in a new tab
         var t = bootstrap.Tooltip.getInstance(a); if (t) t.hide();
+        // Ctrl/Shift/middle-click keeps the browser's own "open in new tab"
+        if (ev.ctrlKey || ev.metaKey || ev.shiftKey || ev.button === 1) return;
+        // normal click: full-screen preview inside the portal (with an "Open in new tab" button)
+        ev.preventDefault();
+        openDocument(items[+a.getAttribute("data-k")]);
       });
       $("docModal").addEventListener("hidden.bs.modal", function () { $("docFrame").src = "about:blank"; });
     }).catch(function (err) { root.innerHTML = '<p class="text-muted small mb-0">Documents could not be loaded: ' + esc(err.message) + '</p>'; console.warn(err); });
